@@ -25,6 +25,21 @@ Your paragraph text starts here...
 - Markdown such as `**bold**` and `*italic*` works inside notes.
 - Inside a note, use single quotes `'like this'` rather than double quotes.
 
+## Adding a video
+
+Put the include on its own line in `index.md`, with a blank line above and below:
+
+```markdown
+{% include video.html youtube="dQw4w9WgXcQ" title="What the video shows" %}
+```
+
+- **YouTube:** the ID is the part after `watch?v=` in the URL (or after `youtu.be/`).
+- **Vimeo:** `vimeo="123456789"` (the number at the end of the URL).
+- **Your own file:** save a small `.mp4` in `assets/video/` and use `src="/assets/video/clip.mp4"`. GitHub rejects files over 100 MB.
+- **Optional:** `caption="Text under the video"`, and `start="90"` to start a YouTube video at 1:30.
+
+The video fills the article column and keeps its 16:9 shape on phones.
+
 ## Previewing locally
 
 Jekyll is installed for Ruby 4.0.10 (`~/.rubies/ruby-4.0.10`). The Mac's built-in Ruby 2.6 is too old to run it. From this folder:

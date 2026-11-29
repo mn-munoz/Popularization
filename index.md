@@ -20,6 +20,8 @@ Here is a second paragraph with no note. Most of your paragraphs will look like 
 <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
 </div>
 
+{% include video.html youtube="5OWurmg41tI" title="What is Vibe Coding? by Matt Palmer" caption="Matt Palmer, *What is Vibe Coding?* (2025)" %}
+
 ## What the researchers did
 
 {% include note.html text="The paper calls this a *longitudinal cohort study*. I dropped the term and described what they actually did instead. Is the method still clear?" %}
@@ -43,5 +45,7 @@ Close by connecting the research back to your hook and to the reader.
 ## References
 
 Fawzy, A., Tahir, A., & Blincoe, K. (2026). Vibe coding in practice: Motivations, challenges, and a future outlook – A grey literature review. In *Proceedings of the IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP ’26)* (pp. 212–223). Association for Computing Machinery. [https://doi.org/10.1145/3786583.3786866](https://doi.org/10.1145/3786583.3786866)
+
+Palmer, M. [@mattpalmer]. (2025, March 27). *What is vibe coding?* [Video]. YouTube. [https://www.youtube.com/watch?v=5OWurmg41tI](https://www.youtube.com/watch?v=5OWurmg41tI)
 
 </div>

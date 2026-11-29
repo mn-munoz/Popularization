@@ -1,0 +1,34 @@
+{% comment %}
+  Responsive video embed.
+
+  YouTube:     {% include video.html youtube="VIDEO_ID" title="What the video shows" %}
+  Vimeo:       {% include video.html vimeo="VIDEO_ID" title="What the video shows" %}
+  Local file:  {% include video.html src="/assets/video/clip.mp4" title="What the video shows" %}
+
+  Optional:    caption="Text shown under the video"
+               start="90"   (YouTube only: start at this many seconds)
+{% endcomment %}
+<figure class="video">
+  <div class="video-frame">
+  {% if include.youtube %}
+    <iframe src="https://www.youtube-nocookie.com/embed/{{ include.youtube }}{% if include.start %}?start={{ include.start }}{% endif %}"
+            title="{{ include.title | default: 'YouTube video' }}"
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen></iframe>
+  {% elsif include.vimeo %}
+    <iframe src="https://player.vimeo.com/video/{{ include.vimeo }}?dnt=1"
+            title="{{ include.title | default: 'Vimeo video' }}"
+            loading="lazy"
+            allow="autoplay; fullscreen; picture-in-picture"
+            allowfullscreen></iframe>
+  {% elsif include.src %}
+    <video controls preload="metadata" title="{{ include.title }}">
+      <source src="{{ include.src | relative_url }}" type="video/mp4">
+      Your browser can't play this video. <a href="{{ include.src | relative_url }}">Download it instead.</a>
+    </video>
+  {% endif %}
+  </div>
+  {% if include.caption %}<figcaption>{{ include.caption | markdownify | remove: '<p>' | remove: '</p>' | strip }}</figcaption>{% endif %}
+</figure>
