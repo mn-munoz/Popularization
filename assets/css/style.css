@@ -78,6 +78,23 @@ body {
 .post-body hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 .post-body .references p, .post-body .references li { font-size: .85rem; padding-left: 2em; text-indent: -2em; }
 
+/* ---------- Embedded tweets ---------- */
+/* Centers the X/Twitter embed. The blockquote styles below are the
+   fallback shown before the script loads, or if it is blocked. */
+.tweet { margin: 2rem 0; }
+.tweet .twitter-tweet { margin: 0 auto !important; }
+.tweet blockquote.twitter-tweet {
+  max-width: 550px;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--rule);
+  border-left: 3px solid #1d9bf0;
+  border-radius: 8px;
+  background: #fff;
+  color: var(--text);
+  font-style: normal;
+}
+.tweet blockquote.twitter-tweet p { margin: 0 0 .5rem; }
+
 /* ---------- Margin notes ---------- */
 /* Floated into the reserved right column, lined up with the top of the
    paragraph they are placed in. */

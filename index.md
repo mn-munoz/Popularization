@@ -15,6 +15,11 @@ Start with a hook. Open on a scene, a surprising fact, or a question your reader
 
 Here is a second paragraph with no note. Most of your paragraphs will look like this. Explain the problem the researchers set out to solve, in everyday language.
 
+<div class="tweet">
+<blockquote class="twitter-tweet" data-dnt="true"><p lang="en" dir="ltr">There&#39;s a new kind of coding I call &quot;vibe coding&quot;, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists. It&#39;s possible because the LLMs (e.g. Cursor Composer w Sonnet) are getting too good. Also I just talk to Composer with SuperWhisper…</p>&mdash; Andrej Karpathy (@karpathy) <a href="https://x.com/karpathy/status/1886192184808149383?ref_src=twsrc%5Etfw">February 2, 2025</a></blockquote>
+<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+</div>
+
 ## What the researchers did
 
 {% include note.html text="The paper calls this a *longitudinal cohort study*. I dropped the term and described what they actually did instead. Is the method still clear?" %}
