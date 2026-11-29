@@ -1,0 +1,10 @@
+title: "Popularization Assignment"
+author: "Merleth Munoz"
+description: "A popularization of an academic paper, with author commentary for peer review."
+baseurl: "/Popularization"
+url: "https://mn-munoz.github.io"
+markdown: kramdown
+kramdown:
+  parse_span_html: true
+exclude:
+  - README.md
