@@ -6,8 +6,8 @@ author: "Merleth Munoz"
 banner: "/assets/img/vibecoding.jpeg"
 banner_alt: "Illustration of a windsurfer riding a wave beside a code editor, with the words Vibe Coding"
 paper:
-  citation: "Author, A. A., & Author, B. B. (Year). Title of the academic paper. Journal Name, Volume(Issue), pages."
-  link: "https://doi.org/"
+  citation: "Author, Ahmed Fawzy, Author, Amjed Tahir & Author, Kelly Blincoe. (2026). Vibe Coding in Practice: Motivations, Challenges, and a Future Outlook – a Grey Literature Review. ICSE-SEIP '26: Proceedings of the IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Practice, 212-223."
+  link: "https://doi.org/10.1145/3786583.3786866"
 ---
 
 {% include note.html text="**Audience:** I'm writing for curious adults with no background in this field. Keep that in mind as you read: does anything assume too much?" %}
@@ -41,7 +41,4 @@ Close by connecting the research back to your hook and to the reader.
 <div class="references" markdown="1">
 
 ## References
-
-Author, A. A., & Author, B. B. (Year). Title of the academic paper. *Journal Name, Volume*(Issue), pages. https://doi.org/
-
 </div>
