@@ -6,7 +6,7 @@ author: "Merleth Munoz"
 banner: "/assets/img/vibecoding.jpeg"
 banner_alt: "Illustration of a windsurfer riding a wave beside a code editor, with the words Vibe Coding"
 paper:
-  citation: "Author, Ahmed Fawzy, Author, Amjed Tahir & Author, Kelly Blincoe. (2026). Vibe Coding in Practice: Motivations, Challenges, and a Future Outlook – a Grey Literature Review. ICSE-SEIP '26: Proceedings of the IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Practice, 212-223."
+  citation: "Fawzy, A., Tahir, A., & Blincoe, K. (2026). Vibe coding in practice: Motivations, challenges, and a future outlook – A grey literature review. In *Proceedings of the IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP ’26)* (pp. 212–223). Association for Computing Machinery."
   link: "https://doi.org/10.1145/3786583.3786866"
 ---
 
@@ -41,4 +41,7 @@ Close by connecting the research back to your hook and to the reader.
 <div class="references" markdown="1">
 
 ## References
+
+Fawzy, A., Tahir, A., & Blincoe, K. (2026). Vibe coding in practice: Motivations, challenges, and a future outlook – A grey literature review. In *Proceedings of the IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP ’26)* (pp. 212–223). Association for Computing Machinery. [https://doi.org/10.1145/3786583.3786866](https://doi.org/10.1145/3786583.3786866)
+
 </div>

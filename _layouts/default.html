@@ -21,7 +21,8 @@
       {% if page.paper %}
       <p class="source">
         <span class="source-label">Popularizing:</span>
-        {% if page.paper.link %}<a href="{{ page.paper.link }}">{{ page.paper.citation }}</a>{% else %}{{ page.paper.citation }}{% endif %}
+        {{ page.paper.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+        {% if page.paper.link %}<a href="{{ page.paper.link }}">{{ page.paper.link }}</a>{% endif %}
       </p>
       {% endif %}
       <p class="review-hint">Notes in the margin (or in shaded boxes on small screens) are my commentary for peer reviewers. They are not part of the blog post.</p>
