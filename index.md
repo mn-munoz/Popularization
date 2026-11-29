@@ -1,8 +1,10 @@
 ---
 layout: default
-title: "Your Blog Post Title Goes Here"
+title: "Vibecoding: Creating Software by Just Talking"
 subtitle: "A one-sentence hook that tells a general reader why this research matters."
 author: "Merleth Munoz"
+banner: "/assets/img/vibecoding.jpeg"
+banner_alt: "Illustration of a windsurfer riding a wave beside a code editor, with the words Vibe Coding"
 paper:
   citation: "Author, A. A., & Author, B. B. (Year). Title of the academic paper. Journal Name, Volume(Issue), pages."
   link: "https://doi.org/"
