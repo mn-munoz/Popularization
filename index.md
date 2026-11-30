@@ -36,26 +36,32 @@ As a Computer Science at Brigham Young University that is intrigued about how AI
 {% include note.html text="Well right now the following is more or less what I will be talking about in the paper, not the actual content." %}
 ## Why people start 
 
+Here I will talk about the motivations that the peer review article talked about. Specially in terms of speed, accecibility and the ability to learn about new technologies. 
 
 
 ## The rush
 
-
+Here I will talk about the experience of several users that vibecoding feels "magical" and that there is some type of dopamine hit over this instant gratification. Talk about how the speed of development is increased in here.
 
 ## The cracks
 
+In this section I will talk about the disadvantages about vibecoding that arouse during the study, such as prompt struggle, the number of iterations, and cases such as frustration where people ended up abandoning a project.
 
+Here I will also discuss how it was hard for non-developers to fix a bug in the application
 
 ## Who checks?
 
+This section talks about quality assurance. Which group of people in the study did QA, who did not, and the effects and consequences that comes with them. 
 
+Here highlighting how people with no previous experience delegate QA to AI or skip it all together
 
 ## Keeping the good parts
 
-
+Mention how in the article we can keep good parts of vibe coding plus here I can add some commentary that I got from my brother in the interview that I did with him. Also, I have to see in which other areas I can include my primary source.
 
 ## Moving Foward
 
+Here I will talk how vibecoding might change the future of software development. Is good? is it bad, I will talk about it in here.
 
 
 ---
