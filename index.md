@@ -18,6 +18,7 @@ How many ideas have succumbed due to a lack of abilities in order to create said
 In the last couple years, we have seen the evolution and the boom of artificial intelligence. Specifically, in [generative AI](). Now, people can create texts, emails, images, etc., with just a prompt, and a model can create something new based on that. Because of that, people can now do and create things that before seemed impossible for them. Among these new creations is an interesting concept: using generative AI to create software. 
 
 {% include note.html text="I think I could add some references to some terms, or topics, however I would like to have outside opinion of which topics and terms would be helpful to define or give extra resources." %}
+
 Using AI to aid in software creation is not new in the field of software development. However, in recent years people have started using generative AI to generate code for them. Initially, it was used to auto complete lines of code. Then, writing sections of code, and now, used to code right alongside a software developer. However, a new practice started to emerge in the last two years: “what if I tell AI what I want and it codes everything for me”. This opens a new world of possibilities and enables people to create applications by just using natural language and without having any knowledge in developing software.
 
 In February 2, 2025, almost two years ago, Andrej Karpathy coined this new way of developing as “vibe-coding”. 
@@ -32,12 +33,17 @@ In February 2, 2025, almost two years ago, Andrej Karpathy coined this new way o
 In comparison of normal software development or AI-assisted, vibecoding doesn’t prioritize how the code works under the hood, but more about how the final product works and how it looks like. 
 As a Computer Science at Brigham Young University that is intrigued about how AI is changing the software industry, I was curious about this new practice. Which people are choosing to “vibe-code”? Why are they choosing to do it? And is this a viable approach in how we create software in the future? 
 
-
-{% include note.html text="Well right now the following is more or less what I will be talking about in the paper, not the actual content." %}
 ## Why people start 
 
-Here I will talk about the motivations that the peer review article talked about. Specially in terms of speed, accecibility and the ability to learn about new technologies. 
+There are several reasons why people might choose to vibe code. Research presented at the [International Conference on Software Engineering](https://doi.org/10.1145/3786583.3786866) investigated through different venues as to what are the main motivations why people engage in this practice. 
 
+### Speed and Efficiency
+
+Speed and efficiency was —by a large margin– the main reason why people decided to vibe code. This makes sense, as vibecoding leaves the writing of code entirely to the LLM, which is way faster than manualy writing the code, specially when it is someone that has minimal or no experience in coding. Partitioners in this study discussed that work that would otherwise take them weeks would now take them just a few hours. This increase of efficiency and speed was not only noted by beginners, but also by experienced developers and organizers.
+
+### Accessibility & Empowerment
+
+The second leading motivation reported for vibecoding is how it lowers barriers for non-coders to create their own software. Instead of having to learn a programming language, the basics of programming, and the necessary tools and knowledge in order to create what one person might want, this person can instead describe what they have in mind in their own natural langugae and get a result in return. 
 
 ## The rush
 
