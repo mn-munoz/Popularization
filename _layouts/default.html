@@ -5,32 +5,76 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{{ page.title | default: site.title }}</title>
   <meta name="description" content="{{ page.subtitle | default: site.description }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600;700&family=Noto+Serif:ital,wght@0,400;0,700;1,400&display=swap">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  {% if page.banner %}
-  <div class="banner">
-    <img src="{{ page.banner | relative_url }}" alt="{{ page.banner_alt | default: '' }}">
-  </div>
-  {% endif %}
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="masthead-name" href="{{ '/' | relative_url }}">{{ site.masthead | default: site.title }}</a>
+      {% if site.tagline %}<span class="masthead-tagline">{{ site.tagline }}</span>{% endif %}
+    </div>
+  </header>
+
   <main class="page">
     <header class="post-header">
+      {% if page.section %}<p class="kicker">{{ page.section }}</p>{% endif %}
       <h1>{{ page.title }}</h1>
-      {% if page.subtitle %}<p class="subtitle">{{ page.subtitle }}</p>{% endif %}
-      <p class="byline">By {{ page.author | default: site.author }}{% if page.date %} · {{ page.date | date: "%B %-d, %Y" }}{% endif %}</p>
-      {% if page.paper %}
-      <p class="source">
-        <span class="source-label">Popularizing:</span>
-        {{ page.paper.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}
-        {% if page.paper.link %}<a href="{{ page.paper.link }}">{{ page.paper.link }}</a>{% endif %}
-      </p>
+      {% if page.subtitle %}<p class="standfirst">{{ page.subtitle }}</p>{% endif %}
+
+      {% if page.banner %}
+      <figure class="hero">
+        <img src="{{ page.banner | relative_url }}" alt="{{ page.banner_alt | default: '' }}">
+        {% if page.banner_caption or page.banner_credit %}
+        <figcaption>
+          {% if page.banner_caption %}<span class="caption">{{ page.banner_caption }}</span>{% endif %}
+          {% if page.banner_credit %}<span class="credit">{{ page.banner_credit }}</span>{% endif %}
+        </figcaption>
+        {% endif %}
+      </figure>
       {% endif %}
-      <p class="review-hint">Notes in the margin (or in shaded boxes on small screens) are my commentary for peer reviewers. They are not part of the blog post.</p>
+
+      <div class="author-line">
+        <p class="author-name">{{ page.author | default: site.author }}</p>
+        {% if page.author_title %}<p class="author-title">{{ page.author_title }}</p>{% endif %}
+      </div>
+      {% if page.date %}<p class="published">Published: {{ page.date | date: "%B %-d, %Y" }}</p>{% endif %}
     </header>
 
-    <article class="post-body">
-      {{ content }}
-    </article>
+    <div class="post-layout">
+      <article class="post-body">
+        {{ content }}
+      </article>
+
+      <aside class="post-sidebar">
+        <section class="side-block">
+          <h2>Author</h2>
+          <p class="author-name">{{ page.author | default: site.author }}</p>
+          {% if page.author_title %}<p class="author-title">{{ page.author_title }}</p>{% endif %}
+        </section>
+
+        {% if page.disclosure %}
+        <section class="side-block">
+          <h2>Disclosure statement</h2>
+          <p>{{ page.disclosure }}</p>
+        </section>
+        {% endif %}
+      </aside>
+    </div>
+
+    {% if page.paper %}
+    <section class="post-end">
+      <div class="end-block">
+        <h2>Research discussed</h2>
+        <p>
+          {{ page.paper.citation | markdownify | remove: '<p>' | remove: '</p>' | strip }}
+          {% if page.paper.link %}<br><a href="{{ page.paper.link }}">{{ page.paper.link }}</a>{% endif %}
+        </p>
+      </div>
+    </section>
+    {% endif %}
 
     <footer class="post-footer">
       <p>Written for WRTG 316 · {{ site.author }}</p>

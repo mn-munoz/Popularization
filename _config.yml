@@ -1,6 +1,8 @@
 title: "Popularization Assignment"
+masthead: "Research, Translated"
+tagline: "New academic research, explained for everyone"
 author: "Merleth Munoz"
-description: "A popularization of an academic paper, with author commentary for peer review."
+description: "A popularization of an academic paper for a general audience."
 baseurl: "/Popularization"
 url: "https://mn-munoz.github.io"
 markdown: kramdown

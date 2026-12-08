@@ -1,16 +1,18 @@
 /* ---------- Base ---------- */
+/* Editorial news-analysis style: white page, serif headline and body,
+   small sans-serif labels, one red accent. */
 :root {
-  --text: #1f2328;
-  --muted: #5b6270;
-  --bg: #fdfcf9;
-  --accent: #2f6f8f;
-  --note-bg: #eef4f7;
-  --note-text: #2b3a44;
-  --rule: #e2ded6;
-  --body-width: 650px;
-  --note-width: 270px;
-  --gutter: 40px;
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --text: #1a1a1a;
+  --muted: #5f5f5f;
+  --bg: #ffffff;
+  --accent: #c8102e;       /* red: kicker, rules */
+  --link: #b3122a;
+  --rule: #e3e3e3;
+  --body-width: 680px;
+  --sidebar-width: 260px;
+  --gutter: 48px;
+  --font-serif: "Noto Serif", Georgia, "Times New Roman", serif;
+  --font-sans: "Noto Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -21,66 +23,173 @@ body {
   margin: 0;
   background: var(--bg);
   color: var(--text);
-  font-family: var(--font-sans);
-  line-height: 1.65;
+  font-family: var(--font-serif);
+  line-height: 1.7;
 }
 
-/* The page reserves a right-hand column for margin notes. */
-.page {
-  max-width: calc(var(--body-width) + var(--note-width) + var(--gutter) + 4rem);
+/* ---------- Masthead ---------- */
+.masthead {
+  border-top: 4px solid var(--accent);
+  border-bottom: 1px solid var(--rule);
+  background: #fff;
+}
+.masthead-inner {
+  max-width: 1100px;
   margin: 0 auto;
-  padding: 3rem 2rem 4rem;
-  padding-right: calc(var(--note-width) + var(--gutter) + 2rem);
+  padding: .9rem 1.5rem;
+  display: flex;
+  align-items: baseline;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.masthead-name {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.35rem;
+  color: var(--text);
+  text-decoration: none;
+  letter-spacing: -.01em;
+}
+.masthead-tagline {
+  font-family: var(--font-sans);
+  font-size: .75rem;
+  color: var(--muted);
 }
 
-/* ---------- Banner ---------- */
-/* Full-width image above everything. Height is capped on wide screens;
-   the crop stays centered so text in the middle of the image remains visible. */
-.banner {
-  width: 100%;
-  max-height: 420px;
-  overflow: hidden;
-  background: #2a2140;
+/* ---------- Page column ---------- */
+/* Reading column on the left, author/disclosure sidebar on the right.
+   The header, end blocks and footer line up with the reading column. */
+.page {
+  max-width: calc(var(--body-width) + var(--gutter) + var(--sidebar-width) + 3rem);
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem 4rem;
 }
-.banner img {
+
+/* ---------- Article header ---------- */
+.post-header,
+.post-end,
+.post-footer { max-width: var(--body-width); }
+.post-header { margin-bottom: 2rem; }
+
+.post-layout {
+  display: grid;
+  grid-template-columns: minmax(0, var(--body-width)) var(--sidebar-width);
+  column-gap: var(--gutter);
+  align-items: start;
+}
+.kicker {
+  font-family: var(--font-sans);
+  font-size: .75rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin: 0 0 .6rem;
+}
+.post-header h1 {
+  font-family: var(--font-serif);
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -.01em;
+  margin: 0 0 .8rem;
+}
+.standfirst {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0 0 1.5rem;
+}
+
+/* Hero image sits inside the column, with caption and credit underneath. */
+.hero { margin: 0 0 1.5rem; }
+.hero img {
   display: block;
   width: 100%;
-  height: 100%;
-  max-height: 420px;
+  height: auto;
+  max-height: 440px;
   object-fit: cover;
-  object-position: center;
 }
-
-/* ---------- Header ---------- */
-.post-header { margin-bottom: 2.5rem; border-bottom: 1px solid var(--rule); padding-bottom: 1.5rem; }
-.post-header h1 { font-size: 2.3rem; line-height: 1.2; margin: 0 0 .4rem; }
-.subtitle { font-size: 1.2rem; color: var(--muted); margin: 0 0 1rem; font-style: italic; }
-.byline, .source, .review-hint {
+.hero figcaption {
   font-family: var(--font-sans);
-  font-size: .8rem; color: var(--muted); margin: .25rem 0;
+  font-size: .75rem;
+  line-height: 1.45;
+  color: var(--muted);
+  margin-top: .5rem;
 }
-.source-label { font-weight: 600; color: var(--text); }
-.review-hint {
-  margin-top: 1rem; padding: .5rem .75rem;
-  border-left: 3px solid var(--accent); background: var(--note-bg); color: var(--note-text);
+.hero .credit { display: block; color: #8a8a8a; }
+
+.author-line { padding-top: 1rem; border-top: 1px solid var(--rule); }
+.author-name {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: .9rem;
+  margin: 0;
+}
+.author-title {
+  font-family: var(--font-sans);
+  font-size: .8rem;
+  color: var(--muted);
+  margin: .1rem 0 0;
+}
+.published {
+  font-family: var(--font-sans);
+  font-size: .75rem;
+  color: var(--muted);
+  margin: .75rem 0 0;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--rule);
 }
 
-/* ---------- Article ---------- */
-.post-body h2 { font-size: 1.5rem; margin: 2.5rem 0 .75rem; line-height: 1.3; }
-.post-body h3 { font-size: 1.2rem; margin: 2rem 0 .5rem; }
-.post-body p { margin: 0 0 1.25rem; }
-.post-body a { color: var(--accent); }
+/* ---------- Article body ---------- */
+.post-body p { margin: 0 0 1.3rem; }
+.post-body h2 {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 2.5rem 0 .75rem;
+}
+.post-body h3 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
+.post-body a {
+  color: var(--link);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 2px;
+}
+.post-body a:hover { text-decoration-thickness: 2px; }
 .post-body img { max-width: 100%; height: auto; display: block; margin: 1.5rem auto; }
+.post-body ul, .post-body ol { padding-left: 1.4rem; margin: 0 0 1.3rem; }
+.post-body li { margin-bottom: .5rem; }
 .post-body blockquote {
-  margin: 1.5rem 0; padding: .25rem 1.25rem;
-  border-left: 3px solid var(--rule); color: var(--muted); font-style: italic;
+  margin: 2rem 0;
+  padding: 0 0 0 1.25rem;
+  border-left: 4px solid var(--accent);
+  font-size: 1.15rem;
+  font-style: italic;
+  color: var(--text);
 }
 .post-body hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
-.post-body .references p, .post-body .references li { font-size: .85rem; padding-left: 2em; text-indent: -2em; }
+
+/* References: hanging indent, smaller sans type. */
+.post-body .references h2 {
+  font-family: var(--font-sans);
+  font-size: .8rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.post-body .references p,
+.post-body .references li {
+  font-family: var(--font-sans);
+  font-size: .8rem;
+  line-height: 1.55;
+  padding-left: 2em;
+  text-indent: -2em;
+}
 
 /* ---------- Embedded tweets ---------- */
-/* Centers the X/Twitter embed. The blockquote styles below are the
-   fallback shown before the script loads, or if it is blocked. */
 .tweet { margin: 2rem 0; }
 .tweet .twitter-tweet { margin: 0 auto !important; }
 .tweet blockquote.twitter-tweet {
@@ -91,18 +200,18 @@ body {
   border-radius: 8px;
   background: #fff;
   color: var(--text);
+  font-family: var(--font-sans);
+  font-size: .9rem;
   font-style: normal;
 }
 .tweet blockquote.twitter-tweet p { margin: 0 0 .5rem; }
 
 /* ---------- Videos ---------- */
-/* Fills the article column and keeps a 16:9 shape at any screen width. */
 .video { margin: 2rem 0; }
 .video-frame {
   position: relative;
   aspect-ratio: 16 / 9;
   background: #000;
-  border-radius: 6px;
   overflow: hidden;
 }
 .video-frame iframe,
@@ -115,63 +224,78 @@ body {
 }
 .video figcaption {
   margin-top: .5rem;
-  font-size: .8rem;
-  color: var(--muted);
-  text-align: center;
-}
-
-/* ---------- Margin notes ---------- */
-/* Floated into the reserved right column, lined up with the top of the
-   paragraph they are placed in. */
-.note {
-  float: right;
-  clear: right;
-  width: var(--note-width);
-  margin-right: calc(-1 * (var(--note-width) + var(--gutter)));
-  margin-top: .3rem;
-  margin-bottom: 1rem;
-  padding: .6rem .8rem;
-  background: var(--note-bg);
-  border-left: 3px solid var(--accent);
-  border-radius: 0 4px 4px 0;
-  color: var(--note-text);
   font-family: var(--font-sans);
   font-size: .75rem;
-  line-height: 1.45;
-  font-style: normal;
-  text-indent: 0;
+  color: var(--muted);
 }
-.note-label {
-  display: block;
-  font-size: .65rem;
+
+/* ---------- End-of-article blocks ---------- */
+.post-end {
+  margin-top: 3rem;
+  border-top: 1px solid var(--rule);
+}
+.end-block {
+  padding: 1.25rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-sans);
+  font-size: .85rem;
+  line-height: 1.55;
+}
+.end-block h2 {
+  font-family: var(--font-sans);
+  font-size: .75rem;
   font-weight: 700;
-  letter-spacing: .06em;
+  letter-spacing: .08em;
   text-transform: uppercase;
-  color: var(--accent);
-  margin-bottom: .2rem;
+  color: var(--muted);
+  margin: 0 0 .5rem;
 }
-.note a { color: var(--accent); }
+.end-block p { margin: 0; }
+.end-block a { color: var(--link); word-break: break-all; }
+
+/* ---------- Sidebar: author and disclosure ---------- */
+.post-sidebar {
+  position: sticky;
+  top: 1.5rem;
+  border-top: 2px solid var(--text);
+}
+.side-block {
+  padding: 1rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-sans);
+  font-size: .8rem;
+  line-height: 1.55;
+}
+.side-block h2 {
+  font-family: var(--font-sans);
+  font-size: .7rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 .5rem;
+}
+.side-block p { margin: 0; }
+.side-block p + p { margin-top: .15rem; }
 
 /* ---------- Footer ---------- */
 .post-footer {
-  clear: both; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule);
+  margin-top: 2.5rem;
   font-family: var(--font-sans);
-  font-size: .75rem; color: var(--muted);
+  font-size: .75rem;
+  color: var(--muted);
 }
 
-/* ---------- Small screens: notes become boxes in the text flow ---------- */
-@media (max-width: 960px) {
+/* ---------- Narrower screens: sidebar moves below the article ---------- */
+@media (max-width: 1000px) {
+  .page { max-width: calc(var(--body-width) + 3rem); }
+  .post-layout { display: block; }
+  .post-sidebar { position: static; margin-top: 3rem; }
+}
+
+@media (max-width: 640px) {
   html { font-size: 17px; }
-  .page { padding: 2rem 1.25rem 3rem; max-width: var(--body-width); }
-  .note {
-    float: none;
-    display: block;
-    width: auto;
-    margin: 0 0 .75rem;
-    font-size: .8rem;
-  }
-}
-
-@media print {
-  .page { padding-right: calc(var(--note-width) + var(--gutter)); }
+  .page { padding: 1.75rem 1.1rem 3rem; }
+  .post-header h1 { font-size: 1.85rem; }
+  .standfirst { font-size: 1.05rem; }
 }

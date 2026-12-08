@@ -1,10 +1,16 @@
 ---
 layout: default
 title: "Vibe Coding: A new way of creating software. Is it viable?"
-subtitle: "A one-sentence hook that tells a general reader why this research matters."
+section: "Science + Technology"
+subtitle: "Anyone can now build an app just by describing it to an AI. Researchers looked at what happens next."
 author: "Merleth Munoz"
+author_title: "Computer Science Student, Brigham Young University"
+date: 2026-12-07
+disclosure: "Merleth Munoz does not work for or receive funding from any company that would benefit from this article. Ronald Munoz, the software engineer interviewed for this piece, is the author's brother."
 banner: "/assets/img/vibecoding.jpeg"
 banner_alt: "Illustration of a windsurfer riding a wave beside a code editor, with the words Vibe Coding"
+# banner_caption: "A short caption describing the image."
+# banner_credit: "Image: source of the image"
 paper:
   citation: "Fawzy, A., Tahir, A., & Blincoe, K. (2026). Vibe coding in practice: Motivations, challenges, and a future outlook – A grey literature review. In *Proceedings of the IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP ’26)* (pp. 212–223). Association for Computing Machinery."
   link: "https://doi.org/10.1145/3786583.3786866"
@@ -69,12 +75,3 @@ If you want to try it, go ahead! However, follow this advice:
 
 ---
 
-<div class="references" markdown="1">
-
-## References
-
-Fawzy, A., Tahir, A., & Blincoe, K. (2026). Vibe coding in practice: Motivations, challenges, and a future outlook – A grey literature review. In *Proceedings of the IEEE/ACM 48th International Conference on Software Engineering: Software Engineering in Practice (ICSE-SEIP ’26)* (pp. 212–223). Association for Computing Machinery. [https://doi.org/10.1145/3786583.3786866](https://doi.org/10.1145/3786583.3786866)
-
-Palmer, M. [@mattpalmer]. (2025, March 27). *What is vibe coding?* [Video]. YouTube. [https://www.youtube.com/watch?v=5OWurmg41tI](https://www.youtube.com/watch?v=5OWurmg41tI)
-
-</div>

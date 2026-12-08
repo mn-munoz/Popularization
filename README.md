@@ -1,6 +1,6 @@
 # POPULARIZATION ASSIGNMENT
 
-A one-page blog (WRTG 316) that popularizes an academic paper, with author's notes in the margin for peer reviewers. It's built with Jekyll and hosted on GitHub Pages.
+A one-page blog (WRTG 316) that popularizes an academic paper. It's built with Jekyll and hosted on GitHub Pages.
 
 Live site: https://mn-munoz.github.io/Popularization/
 
@@ -10,20 +10,6 @@ Everything you write goes in `index.md`.
 
 - **Title, subtitle, paper citation:** edit the block between the `---` lines at the top.
 - **Body:** regular Markdown (`## Heading`, `*italic*`, `**bold**`, `> quote`, `![alt](image.png)`).
-
-## Adding a margin note
-
-Put the note on the line **directly above** the paragraph it's about, with **no blank line** between them:
-
-```markdown
-{% include note.html text="Why I chose this analogy. Does it work for you?" %}
-Your paragraph text starts here...
-```
-
-- On wide screens the note shows in the right margin next to that paragraph.
-- On phones it shows as a shaded box at the top of the paragraph.
-- Markdown such as `**bold**` and `*italic*` works inside notes.
-- Inside a note, use single quotes `'like this'` rather than double quotes.
 
 ## Adding a video
 
@@ -61,8 +47,7 @@ Then open http://localhost:4000/Popularization/. The page reloads by itself each
 
 | File | Purpose |
 |---|---|
-| `index.md` | The article and notes |
+| `index.md` | The article and its front matter (title, author, disclosure, etc.) |
 | `_config.yml` | Site title, author, base URL |
 | `_layouts/default.html` | Page structure (header, article, footer) |
-| `_includes/note.html` | Margin note markup |
-| `assets/css/style.css` | Layout, typography, margin-note styling |
+| `assets/css/style.css` | Layout, typography, sidebar styling |
