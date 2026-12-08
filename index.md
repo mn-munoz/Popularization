@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Vibecoding: A new way of creating software. Is it viable?"
+title: "Vibe Coding: A new way of creating software. Is it viable?"
 subtitle: "A one-sentence hook that tells a general reader why this research matters."
 author: "Merleth Munoz"
 banner: "/assets/img/vibecoding.jpeg"
@@ -10,13 +10,13 @@ paper:
   link: "https://doi.org/10.1145/3786583.3786866"
 ---
 
-How many ideas have succumbed due to a lack of abilities in order to create said idea? How many people have given up in trying to innovate due to a lack of resources, time, or knowledge? What if that was no longer a limitation?
+How many ideas have been abandoned because the person behind them lacked the skills to build them? How many people have given up on innovating due to a lack of resources, time, or knowledge? What if that was no longer a limitation?
 
-In the last couple years, we have seen the evolution and the boom of artificial intelligence. Specifically, in [generative AI](). Now, people can create texts, emails, images, etc., with just a prompt, and a model can create something new based on that. Because of that, people can now do and create things that before seemed impossible for them. Among these new creations is an interesting concept: using generative AI to create software. 
+In the last couple of years, we have seen the evolution and boom of artificial intelligence, specifically [generative AI](https://www.ibm.com/think/topics/generative-ai). Now, people can create texts, emails, images, and more with just a prompt, and a model can create something new based on it. Because of that, people can now do and create things that before seemed impossible for them. Among these new creations is an interesting concept: using generative AI to create software.
 
-Using AI to aid in software creation is not new in the field of software development. However, in recent years people have started using generative AI to generate code for them. Initially, it was used to auto complete lines of code. Then, writing sections of code, and now, used to code right alongside a software developer. However, a new practice started to emerge in the last two years: “what if I tell AI what I want and it codes everything for me”. This opens a new world of possibilities and enables people to create applications by just using natural language and without having any knowledge in developing software.
+Using AI to aid in software creation is not new in the field of software development. However, in recent years people have started using generative AI to generate code for them. Initially, it was used to [autocomplete lines of code](https://codegen.com/glossary/ai-code-completion/). Then, it was used to write sections of code, and now, it is used to code right alongside a software developer. However, a new practice has started to emerge in the last two years: “What if I tell AI what I want and it codes everything for me?” This opens a new world of possibilities and enables people to create applications using just natural language, without any knowledge of software development.
 
-In February 2, 2025, almost two years ago, Andrej Karpathy coined this new way of developing as “vibe-coding”. 
+On February 2, 2025, almost two years ago, [Andrej Karpathy](https://en.wikipedia.org/wiki/Andrej_Karpathy) gave this new way of developing a name: “vibe coding.”
 
 <div class="tweet">
 <blockquote class="twitter-tweet" data-dnt="true"><p lang="en" dir="ltr">There&#39;s a new kind of coding I call &quot;vibe coding&quot;, where you fully give in to the vibes, embrace exponentials, and forget that the code even exists. It&#39;s possible because the LLMs (e.g. Cursor Composer w Sonnet) are getting too good. Also I just talk to Composer with SuperWhisper…</p>&mdash; Andrej Karpathy (@karpathy) <a href="https://x.com/karpathy/status/1886192184808149383?ref_src=twsrc%5Etfw">February 2, 2025</a></blockquote>
@@ -25,51 +25,47 @@ In February 2, 2025, almost two years ago, Andrej Karpathy coined this new way o
 
 {% include video.html youtube="5OWurmg41tI" title="What is Vibe Coding? by Matt Palmer" caption="Matt Palmer, *What is Vibe Coding?* (2025)" %}
 
-In comparison of normal software development or AI-assisted, vibecoding doesn’t prioritize how the code works under the hood, but more about how the final product works and how it looks like. 
-As a Computer Science at Brigham Young University that is intrigued about how AI is changing the software industry, I was curious about this new practice. Which people are choosing to “vibe-code”? Why are they choosing to do it? And is this a viable approach in how we create software in the future? I will share about the findings of a research based on this practice and the commentary of Senior Software Engineer Ronald Munoz.
+Compared to traditional or [AI-assisted software development](https://www.sonarsource.com/resources/library/ai-assisted-software-development/), vibe coding doesn’t prioritize how the code works under the hood, but rather how the final product works and what it looks like.
 
-## Why people start 
+As a Computer Science student at Brigham Young University who is intrigued by how AI is changing the software industry, I was curious about this new practice. Who is choosing to vibe code? Why are they choosing to do it? And is this a viable approach to how we create software in the future? I will share the findings of [a study on this practice](https://doi.org/10.1145/3786583.3786866), along with commentary from Senior Software Engineer and older brother, Ronald Munoz.
 
-There are several reasons why people might choose to vibe code. Research presented at the [International Conference on Software Engineering](https://doi.org/10.1145/3786583.3786866) investigated through different venues as to what are the main motivations why people engage in this practice. 
+## The promise 
 
-### Speed and Efficiency
+By far, the most common reason people gave for vibe coding was speed. Practitioners described finishing work that would otherwise take weeks in just a few hours. This was consistent in all groups: experienced developers, organizations, and individuals all reported this exact same boost. When I asked Ronald why people vibe code, his answer was simple: "It's easy."
 
-Speed and efficiency was —by a large margin– the main reason why people decided to vibe code. This makes sense, as vibecoding leaves the writing of code entirely to the LLM, which is way faster than manualy writing the code, specially when it is someone that has minimal or no experience in coding. Partitioners in this study discussed that work that would otherwise take them weeks would now take them just a few hours. This increase of efficiency and speed was not only noted by beginners, but also by experienced developers and organizers. This reason is confirmed in my interview with Munoz since when asked about why people choose to vibecode, he answerd that people decide to do it because it is easy. 
+The second reason is access. Normally, if someone wanted to build software, that means learning the basic principles of programming, a [programming language](https://en.wikipedia.org/wiki/Programming_language), and a whole set of tools. When someone vibe codes, they skip all of that. They just describe what they want in plain language and get a result back. 
 
-### Accessibility & Empowerment
+The third reason, and it didn't surprise me because I have done the same, is learning. Many people use vibe coding as a hands-on tutor or a [sandbox](https://en.wikipedia.org/wiki/Sandbox_(software_development)). By trying out different prompts and seeing the results, many practitioners reported an intuition on how the code works. Some even reported using it to pick up new programming languages without formal training. I am an example of that. See this website? It was vibe coded, and because of that I learned a new and simple way to create a simple blog website. 
 
-The second leading motivation reported for vibecoding is how it lowers barriers for non-coders to create their own software. Instead of having to learn a programming language, the basics of programming, and the necessary tools and knowledge in order to create what one person might want, this person can instead describe what they have in mind in their own natural langugae and get a result in return. 
-
-### Learning & Experimentation
-
-The third leading motivation as to why people decide to vibe code is to learn and experiment. These venues mentioned using vibecoding as a hands-on tutor and as a sandbox for trying out new ideas, and these practitioners described that by experimenting with prompts and outputs, they quicky developed an intuition about what works and what doesn't. This also enabled coders to explore new programming languages and frameworks in an accelerated pace without any type of formal training and it also helped them to speed up learning and confidence in coding tasks.
-
-### Other motivations. 
-
-Other reported motivations for vibe coding were: Creative Exploration, Fast Prototyping, Reducing Mental Effort, Frustration Avoidance, Escape Complexity, Curiosity or Play. While the article did not go in-depth over these motivations, they were still reported and are interesting to see. 
+Additionally, people also mentioned [prototyping](https://sparkbusinessworks.com/blog/prototyping-in-software-development/) ideas quickly, avoiding frustration, and simply having fun. 
 
 ## The rush
 
-Moving unto the actual experience of vibecoding, a vast mayority of practitioners (64% of the pracitioners that reported their experience while vibe-coding) reported a positive experience while vibe coding. They described it as fast and easy. Often, they even described it as "magical". The people of this group said that they could get working aplications within minutes by having simple, natural conversations with the AI. The way AI created imidiate results created a sense of momentum that the practitioners described as addictive. Some, even described this feeling like a dopamine hit when the final result that the person wanted, such as a prototype, deployments, or related events came quickly together. 
+Moving on to the actual experience of vibe coding, 64% of the people who described their experience described it as a positive experience. They said it was fast and easy. Often, they even described it as "magical." The people in this group said that they could get working applications within minutes by having simple, natural conversations with the AI. The way AI created immediate results built a sense of momentum that practitioners described as addictive. Some even compared this feeling to a dopamine hit when the result they wanted came together quickly. Another 8% described the experience as fun and said it gave them a sense of creative satisfaction.
 
 ## The cracks
 
-Now, 64% of people had an amazing experience with AI. That leaves 36% that did not experienced the same thing. 13% of that total experienced promt struggle and iteration. What does this mean? This means that the first result that they got was not quite what they wanted, so they prompt the AI to fix the problem. The AI would change some things, but it wasn't exaclty what the user wanted, so the user sent another prompt, and they continued this cycle until they got the result that they wanted. Some of these individuals even reported that they went through hundreds of iterations before the code was usable. The next biggest group of those that had a negative experience was of 11%, and they reported something called Code Breakdown or Abandoment. This happens when the generated code was so complex and buggy that some practitioners reported to scrapping or abanding projects all together. 
+The other side of the story shows another perspective. About 13% described getting stuck in a loop: The results were close, but not right. They then asked AI to fix it. It did, but not exactly the way the person wanted. So they tried again, and again, and again. Some of these individuals reported trying hundreds of times before getting a result they were satisfied with. Another 11% had an even worse story. The code ended up so big, tangled, and buggy that they abandoned the project altogether, while 2% reported that the experience was confusing or that there were many misunderstandings, and 2% encountered that the AI [made things up along the way](https://cloud.google.com/discover/what-are-ai-hallucinations).
 
-When practitioners were asked about the quality of the code, the vast mayority agreed that the quality of the code was flawed, error-proned, fragile, etc. Only 3% of the venues that mentioned the quality of the code mentioned the code being clean and high quality. This now puts into question about how do people that vibecode check the quality of the code generated. When asked about what he thought about the quality of vibecoded software, Munoz answered similarly to the mayority, although more pessimistic, as he called it "bad-quality" code and that vibecoding has no future in the software developer industry, but it is fine if someone that has no previous experience with coding makes a program while vibecoding. 
+This raises a question: who is checking the code?
 
-## Who checks?
+In software, [quality assurance (QA)](https://www.iso.org/quality-management/quality-assurance) means testing code to make sure it's fast, secure, and does what it's supposed to do. The study found that most vibe coders skip this crucial step. They trust the AI's output, ask the AI to fix its own mistakes, or even ask the AI to do the testing. Only 29% of practitioners mentioned any manual edits or testing where they took charge and actively were seeking to ensure the quality of the code. These practitioners tended to be experienced developers who knew how crucial this step is and the cost of not doing it. 
 
-This reasearch also explored the quality assurance (QA) practices of vibe-coders. Quality assurance, as the name suggests, is the practice of evaluating the quality of the code to assure that the final user has a cood product. This includes verifying if the code is fast enough, if it is secure enough, is it doing what it is supposed to do. The results were interesting. Most practitioners that mentioned any practice of quality assurance (or lack there of) reported that they skipped this step of QA, just trusted what the AI gave them, reprompted the AI instead of debugging or straight up delegated QA back to the AI. Only 29% of those who reported how they ensured the quality of the code menitoned any type of manual testing or edits. With some of them emphizing the risks of using this generated code in production without any type of review, with the vast mayority of these individuals being experienced developers that already have experience in writing code that is used at larger scales.
+Ronald has seen the consequences firsthand. He mentioned that "...it is evident [who vibe codes]". He described that their code was poorly organized, and when asked what the code was doing, they couldn't explain what it did, so the rest of the team had to fix and clean up that code. His final verdict was that vibe-coded software was of "bad quality and had poor [software architecture](https://www.computer.org/resources/software-architecture)."
 
-If anything, vibecoding in a production environment might impact others. In the interview I brought up the question of what was Munoz's experiene with developers that vibecode. His response was rather negative. He said that it was evident who were the individuals that vibecoded, as the architecture of their code was inferior and they did not understood their own code. As a result, this caused more problems to the other members of the team.
+## Moving Forward
 
-He, however gave an interesting answer when asked about what would be a responsible use of vibecoding. He said that in order to do this practice responsibly, the person has to do deterministic checks of the code to ensure that the code is doing what it is supposed to be doing it the correct way, without relying on the impredictive nature of an LLM's generative funtionalilty. 
+Is vibe coding viable? The answer is, well, it depends. 
 
-## Moving Foward
+For those who don't know how to code, it is a genuine breakthrough. They can now create a small app that automates a tedious task, prototype an idea, or even create a personal tool that frees up time for more valuable work. Even Ronald who is rather skeptical of using vibe-coded software in a formal [production environment](https://www.suse.com/topics/definition/production-environment/) agrees that this use is fine. 
 
-Vibecoding is here to stay, that is clear. Whether that is a good or a bad thing deppends on who exactly is doing it. It is good that it opens the ability to new people to create programs useful for them instead of doing repetitive and tedious tasks. This leaves people the choice and the ability to spend time in more important and valuable assigmsnets. However, if it is by an actual developer it can be dangreous. If they do not check the quality of the code, it can cause issues such as security breaches, lower performances, incorrect behaviour, and all of those things in a business setting can create critial issues, the most important ones being a loss of revenue or getting into actual legal problems. 
+For professional software, though, the risks are real. Code that nobody understands or tests can cause critical risks such as [security breaches](https://www.ibm.com/think/topics/data-breach), poor performance, and incorrect behavior. In a business, that can mean loss of revenue or even legal trouble. Ronald's idea of responsible vibe coding comes down to this: AI is unpredictable by nature. Make sure whatever it is testing the code, is not. Ensure it is [deterministic](https://en.wikipedia.org/wiki/Deterministic_algorithm), so no matter how many times you pass the same information, the result will always be the same. 
 
+If you want to try it, go ahead! However, follow this advice: 
+
+- Start small; that way you get experience of how this process works. Don't go too big or do anything that handles sensitive information.
+- Test what you get. Don't assume that the result is correct.
+- Know when to call a human. If people depend on your code, it means it is a good time to ask someone who knows how to code to look at it. 
 
 ---
 
